@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 340" role="img" aria-label="Inky, the YOZMAZ show cat">
+  <g stroke="#211815" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#28201c" d="M69 112 40 45q-8-19 9-17l70 48q20-8 43 0l63-48q18-9 15 13l-12 74q24 30 23 66-1 57-44 80l31 44q10 18-9 18h-34l-18-49q-28 13-59 2l-22 46H62q-20 0-10-18l25-50q-33-24-33-70 0-42 25-72Z"/>
+    <path fill="#f2dfb7" d="m55 43 54 43-34 17Zm158 2-44 40 39 15Z"/>
+    <path fill="#fff1ce" d="M91 127q19-20 39 2-10 26-34 19Zm62 1q22-18 40 3-9 26-34 17Z"/>
+    <ellipse cx="113" cy="143" rx="7" ry="13" fill="#221815" stroke="none"/><ellipse cx="174" cy="143" rx="7" ry="13" fill="#221815" stroke="none"/>
+    <path fill="#b9483c" d="M132 169q9-9 18 0l-9 12Z"/><path fill="none" d="M141 181q-2 15-17 15m17-15q2 15 17 15"/>
+    <path fill="#fff0cd" d="M47 190q-29-12-31 9 4 19 34 11m179-20q31-12 34 9-4 19-35 11"/>
+    <path fill="#a43e33" d="M92 227q47 22 98 0l19 40q-68 38-136 0Z"/><path fill="#e0b24d" d="m126 234 15 11 15-11-7 25h-16Z"/>
+    <path fill="none" d="M59 314h48m67 0h47"/>
+  </g>
+  <path fill="#fff1ce" d="M118 210h47l-8 19-15 11-16-11Z" stroke="#211815" stroke-width="7" stroke-linejoin="round"/>
+  <path fill="#b9483c" d="m141 221 12 10-12 11-12-11Z" stroke="#211815" stroke-width="5"/>
+</svg>
